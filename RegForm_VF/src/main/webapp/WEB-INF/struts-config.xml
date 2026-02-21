@@ -1,0 +1,17 @@
+<!DOCTYPE struts-config SYSTEM "struts-config_1_3.dtd">
+<struts-config>
+    <form-beans>
+        <form-bean name="RF" type="beans.RegForm"/>
+    </form-beans>
+
+<!--  from to validator -->
+    <action-mappings>
+        <action path="/reg" name="RF" scope="session" input="/index.jsp" validate="true">           
+        </action>
+    </action-mappings>
+    <message-resources parameter="beans/Messages"/>
+    <plug-in className="org.apache.struts.validator.ValidatorPlugIn">
+        <set-property property="pathnames" value="/WEB-INF/EmpRegForm.xml,/WEB-INF/validator-rules.xml"/>
+      </plug-in>
+</struts-config>
+

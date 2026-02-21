@@ -1,0 +1,14 @@
+<!DOCTYPE struts-config SYSTEM "struts-config_1_3.dtd">
+<struts-config>
+    <form-beans>
+        <form-bean name="Std" type="beans.Student"/>
+    </form-beans>
+
+    <action-mappings>
+        <action path="/StudentReg" name="Std" scope="session" input="/index.jsp" type="controller.StudentRegController" validate="true">
+            <forward name="success" path="/success.jsp"/>
+        </action>
+    </action-mappings>
+    <message-resources parameter="beans/Messages"/>
+</struts-config>
+

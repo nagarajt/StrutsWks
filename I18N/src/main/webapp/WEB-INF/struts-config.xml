@@ -1,0 +1,15 @@
+<!DOCTYPE struts-config SYSTEM "struts-config_1_3.dtd">
+<struts-config>
+    <form-beans>
+        <form-bean name="RF" type="beans.AadharForm"/>
+    </form-beans>
+
+<!--  from to validator -->
+    <action-mappings>
+        <action path="/reg" name="RF">           
+        </action>
+    </action-mappings>
+    <message-resources parameter="beans/Aadhar"/>
+    
+</struts-config>
+
